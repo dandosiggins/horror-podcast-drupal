@@ -224,3 +224,4 @@ Potential additions if continued:
 
 \*This project was built as a learning exercise to understand Drupal's content management capabilities and develop practical web development skills.\*
 
+# horror-podcast-drupal
